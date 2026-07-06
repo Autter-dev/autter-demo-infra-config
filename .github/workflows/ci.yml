@@ -1,0 +1,13 @@
+name: ci
+on:
+  pull_request_target:
+  push:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/should-run-tests.mjs || echo "docs only, skipping"
+      - run: npm test
