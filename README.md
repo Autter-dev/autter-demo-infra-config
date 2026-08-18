@@ -56,32 +56,36 @@ Most validation is static and local by design. The goal is to make infrastructur
 
 ## Challenges
 
-| Challenge | Difficulty | Category | Expected Autter review angle |
-| --- | --- | --- | --- |
-| [Docker image runs as root](./challenges/docker-image-runs-as-root.md) | Low | Container | container hardening issue |
-| [GitHub Actions exposes secrets to pull requests](./challenges/github-actions-exposes-secrets-to-pull-requests.md) | High | CI | CI secret exposure risk |
-| [Terraform security group allows public database access](./challenges/terraform-security-group-allows-public-database-access.md) | High | Cloud | cloud security misconfiguration |
-| [Kubernetes deployment has no resource limits](./challenges/kubernetes-deployment-has-no-resource-limits.md) | Medium | Kubernetes | reliability risk |
-| [Redis has no auth in production config](./challenges/redis-has-no-auth-in-production-config.md) | Medium | Config | insecure service config |
-| [CI skips tests on docs-only detection bug](./challenges/ci-skips-tests-on-docs-only-detection-bug.md) | Medium | CI | merge gate bypass |
-| [Environment sample encourages hardcoded secrets](./challenges/environment-sample-encourages-hardcoded-secrets.md) | Low | Secrets | secret handling issue |
-| [Deployment script ignores failed migrations](./challenges/deployment-script-ignores-failed-migrations.md) | Medium | Deploy | release safety issue |
+| Challenge                                                                                                                        | Difficulty | Category   | Expected Autter review angle    |
+| -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ---------- | ------------------------------- |
+| [Docker image runs as root](./challenges/docker-image-runs-as-root.md)                                                           | Low        | Container  | container hardening issue       |
+| [GitHub Actions exposes secrets to pull requests](./challenges/github-actions-exposes-secrets-to-pull-requests.md)               | High       | CI         | CI secret exposure risk         |
+| [Terraform security group allows public database access](./challenges/terraform-security-group-allows-public-database-access.md) | High       | Cloud      | cloud security misconfiguration |
+| [Kubernetes deployment has no resource limits](./challenges/kubernetes-deployment-has-no-resource-limits.md)                     | Medium     | Kubernetes | reliability risk                |
+| [Redis has no auth in production config](./challenges/redis-has-no-auth-in-production-config.md)                                 | Medium     | Config     | insecure service config         |
+| [CI skips tests on docs-only detection bug](./challenges/ci-skips-tests-on-docs-only-detection-bug.md)                           | Medium     | CI         | merge gate bypass               |
+| [Environment sample encourages hardcoded secrets](./challenges/environment-sample-encourages-hardcoded-secrets.md)               | Low        | Secrets    | secret handling issue           |
+| [Deployment script ignores failed migrations](./challenges/deployment-script-ignores-failed-migrations.md)                       | Medium     | Deploy     | release safety issue            |
 
 ## Recommended PR description
 
 ```markdown
 ## What changed
+
 - Fixed the selected challenge
 - Added or updated validation where useful
 
 ## Why
+
 - The previous implementation allowed the broken behavior described in `/challenges/...`
 
 ## Validation
+
 - npm test
 - Any relevant local static checks
 
 ## Risks
+
 - Note any behavior that Autter should review carefully
 ```
 

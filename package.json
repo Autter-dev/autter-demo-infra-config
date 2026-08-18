@@ -1,1 +1,11 @@
-{"name":"autter-demo-infra-config","version":"0.1.0","private":false,"scripts":{"test":"node scripts/validate.mjs"},"devDependencies":{}}
+{
+  "name": "autter-demo-infra-config",
+  "version": "0.1.0",
+  "private": false,
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.6"
+  }
+}
